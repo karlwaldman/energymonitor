@@ -5,7 +5,6 @@
 ## Product
 
 - [EnergyMonitor dashboard](https://energy-monitor.app): The live dashboard. Interactive globe with energy and military data layers, regional presets, time filters, commodity price panels and curated energy news feeds.
-- [Settings](https://energy-monitor.app/settings.html): Choose which panels and data layers the dashboard shows.
 
 ## Data and API
 
@@ -14,7 +13,7 @@
 
 ## Pricing
 
-- EnergyMonitor is free to use. There is no paid plan and no signup.
+- EnergyMonitor is free to use. There is no paid plan and no account to create.
 - OilPriceAPI, the price data source, has its own plans: [OilPriceAPI pricing](https://oilpriceapi.com/pricing).
 
 ## Source
