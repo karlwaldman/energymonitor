@@ -1,0 +1,22 @@
+# EnergyMonitor
+
+> EnergyMonitor is a free, browser-based energy intelligence dashboard. It puts live commodity prices, pipeline and port maps, vessel tracking, military activity near energy chokepoints, and energy news on one interactive map. Commodity price data comes from OilPriceAPI. The dashboard is open source (MIT) and needs no account.
+
+## Product
+
+- [EnergyMonitor dashboard](https://energy-monitor.app): The live dashboard. Interactive globe with energy and military data layers, regional presets, time filters, commodity price panels and curated energy news feeds.
+- [Settings](https://energy-monitor.app/settings.html): Choose which panels and data layers the dashboard shows.
+
+## Data and API
+
+- [OilPriceAPI](https://oilpriceapi.com): The commodity price API behind the dashboard's price panels (WTI, Brent, natural gas and more). Use it directly to get the same prices in your own application.
+- [OilPriceAPI documentation](https://docs.oilpriceapi.com): Endpoints, authentication and code examples for the price data.
+
+## Pricing
+
+- EnergyMonitor is free to use. There is no paid plan and no signup.
+- OilPriceAPI, the price data source, has its own plans: [OilPriceAPI pricing](https://oilpriceapi.com/pricing).
+
+## Source
+
+- [Source code on GitHub](https://github.com/karlwaldman/energymonitor): MIT-licensed. Fork of koala73/worldmonitor, refocused on the energy sector. Self-hosting instructions are in the README.
