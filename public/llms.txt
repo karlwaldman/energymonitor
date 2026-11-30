@@ -1,19 +1,19 @@
 # EnergyMonitor
 
-> EnergyMonitor is a free, browser-based energy intelligence dashboard. It puts live commodity prices, pipeline and port maps, and energy news on one interactive map. Commodity price data comes from OilPriceAPI. The dashboard is open source (MIT) and needs no account to view; the OilPriceAPI energy news panel needs an OilPriceAPI key.
+> EnergyMonitor is a free, browser-based energy intelligence dashboard. It shows commodity prices, energy infrastructure such as pipelines and ports, and energy news on one interactive map. Commodity price data comes from OilPriceAPI. The dashboard is open source (MIT) and needs no account.
 
 ## Product
 
-- [EnergyMonitor dashboard](https://energy-monitor.app): The live dashboard. Interactive globe with energy infrastructure layers, regional presets, time filters, commodity price panels and curated energy news feeds. Vessel (AIS) and military flight layers depend on third-party relays and can be unavailable.
+- [EnergyMonitor dashboard](https://energy-monitor.app): The live dashboard. Interactive map with energy infrastructure layers, regional view presets, time filters, a commodity price panel and news feeds. Vessel (AIS) and flight layers depend on third-party relays and can be unavailable.
 
 ## Data and API
 
-- [OilPriceAPI](https://oilpriceapi.com): The commodity price API behind the dashboard's price panels (WTI, Brent, natural gas and more). Use it directly to get the same prices in your own application.
+- [OilPriceAPI](https://oilpriceapi.com): The commodity price API behind the dashboard's price panel. Use it directly to get the same prices in your own application.
 - [OilPriceAPI documentation](https://docs.oilpriceapi.com): Endpoints, authentication and code examples for the price data.
 
 ## Pricing
 
-- EnergyMonitor is free to use. There is no paid plan and no account to create. The OilPriceAPI energy news panel asks for your own OilPriceAPI key.
+- EnergyMonitor is free to use. There is no paid plan and no account to create. The price panel shows a free set of commodities; adding your own OilPriceAPI key in the panel shows more.
 - OilPriceAPI, the price data source, has its own plans: [OilPriceAPI pricing](https://oilpriceapi.com/pricing).
 
 ## Source
