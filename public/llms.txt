@@ -1,6 +1,6 @@
 # EnergyMonitor
 
-> EnergyMonitor is a free, browser-based energy intelligence dashboard. It shows commodity prices, energy infrastructure such as pipelines and ports, and energy news on one interactive map. Commodity price data comes from OilPriceAPI. The dashboard is open source (MIT) and needs no account.
+> EnergyMonitor is a free, browser-based energy intelligence dashboard. It has an interactive map of energy infrastructure such as pipelines and ports, plus a commodity price panel and energy news feeds. The commodity price panel uses OilPriceAPI data. The dashboard is open source (MIT) and needs no account.
 
 ## Product
 
